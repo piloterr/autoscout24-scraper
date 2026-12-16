@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [AutoScout24 Ad API](#autoscout24-ad-api) | `/v2/autoscout24/ad` | 1 | Read one AutoScout24 listing, including an inactive ad that still exposes the listing. Price, vehicle, seller, and location. (1 credit) |
-| [AutoScout24 Search API](#autoscout24-search-api) | `/v2/autoscout24/search` | 1 | Search AutoScout24 listings from a search URL. Each card has make, model, numeric price, mileage, and the listing URL. (1 credit) |
+| [AutoScout24 Ad API](#autoscout24-ad-api) | `/v2/autoscout24/ad` | 100 | Read one AutoScout24 listing, including an inactive ad that still exposes the listing. Price, vehicle, seller, and location. (100 credits) |
+| [AutoScout24 Search API](#autoscout24-search-api) | `/v2/autoscout24/search` | 100 | Search AutoScout24 listings from a search URL. Each card has make, model, numeric price, mileage, and the listing URL. (100 credits) |
 
 ## Table of contents
 
@@ -47,9 +47,9 @@ pip install requests        # Python
 
 ## AutoScout24 Ad API
 
-Read one AutoScout24 listing, including an inactive ad that still exposes the listing. Price, vehicle, seller, and location. (1 credit)
+Read one AutoScout24 listing, including an inactive ad that still exposes the listing. Price, vehicle, seller, and location. (100 credits)
 
-`GET | POST https://api.piloterr.com/v2/autoscout24/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/autoscout24/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -281,9 +281,9 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## AutoScout24 Search API
 
-Search AutoScout24 listings from a search URL. Each card has make, model, numeric price, mileage, and the listing URL. (1 credit)
+Search AutoScout24 listings from a search URL. Each card has make, model, numeric price, mileage, and the listing URL. (100 credits)
 
-`GET | POST https://api.piloterr.com/v2/autoscout24/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/autoscout24/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -457,7 +457,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/autoscout24/ad` **1**, `/v2/autoscout24/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/autoscout24/ad` **100**, `/v2/autoscout24/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the AutoScout24 API return?
 
