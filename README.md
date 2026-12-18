@@ -8,15 +8,15 @@
 
 The **Piloterr AutoScout24 Scraper API** lets you extract public data from AutoScout24 as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **AutoScout24 Ad API** — Read one AutoScout24 listing, including an inactive ad that still exposes the listing.
-- **AutoScout24 Search API** — Search AutoScout24 listings from a search URL.
+- **AutoScout24 Ad API** — AutoScout24 ad API: read one car listing with price, vehicle details, seller and location, including inactive or sold ads still shown on the site.
+- **AutoScout24 Search API** — AutoScout24 search API: search car listings from a search URL on AutoScout24 country sites, with make, model, price, mileage and listing URL.
 
 Use it for listing monitoring, price benchmarks, stock sourcing or market analytics on second-hand and vehicle marketplaces.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [AutoScout24 Ad API](#autoscout24-ad-api) | `/v2/autoscout24/ad` | 100 | Read one AutoScout24 listing, including an inactive ad that still exposes the listing. Price, vehicle, seller, and location. (100 credits) |
-| [AutoScout24 Search API](#autoscout24-search-api) | `/v2/autoscout24/search` | 100 | Search AutoScout24 listings from a search URL. Each card has make, model, numeric price, mileage, and the listing URL. (100 credits) |
+| [AutoScout24 Ad API](#autoscout24-ad-api) | `/v2/autoscout24/ad` | 100 | AutoScout24 ad API |
+| [AutoScout24 Search API](#autoscout24-search-api) | `/v2/autoscout24/search` | 100 | AutoScout24 search API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## AutoScout24 Ad API
 
-Read one AutoScout24 listing, including an inactive ad that still exposes the listing. Price, vehicle, seller, and location. (100 credits)
+AutoScout24 ad API: read one car listing with price, vehicle details, seller and location, including inactive or sold ads still shown on the site.
 
 `GET | POST https://api.piloterr.com/v2/autoscout24/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -281,7 +281,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## AutoScout24 Search API
 
-Search AutoScout24 listings from a search URL. Each card has make, model, numeric price, mileage, and the listing URL. (100 credits)
+AutoScout24 search API: search car listings from a search URL on AutoScout24 country sites, with make, model, price, mileage and listing URL.
 
 `GET | POST https://api.piloterr.com/v2/autoscout24/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -485,12 +485,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Autoplius Scraper API](https://github.com/piloterr/autoplius-scraper)
+- [Autotalli Scraper API](https://github.com/piloterr/autotalli-scraper)
 - [Autotrader Scraper API](https://github.com/piloterr/autotrader-scraper)
+- [Autovit Scraper API](https://github.com/piloterr/autovit-scraper)
+- [Bazoš Scraper API](https://github.com/piloterr/bazos-scraper)
 - [Bland Scraper API](https://github.com/piloterr/bland-scraper)
-- [Blocket Scraper API](https://github.com/piloterr/blocket-scraper)
-- [Copart Scraper API](https://github.com/piloterr/copart-scraper)
-- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
-- [DBA Scraper API](https://github.com/piloterr/dba-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
